@@ -151,6 +151,11 @@ do
   -- Show which line your cursor is on
   vim.o.cursorline = true
 
+  -- Tab indentation sane defaults
+  vim.o.tabstop = 2
+  vim.o.shiftwidth = 2
+  vim.o.softtabstop = 2
+
   -- Minimal number of screen lines to keep above and below the cursor.
   vim.o.scrolloff = 10
 
@@ -727,7 +732,9 @@ do
     -- gopls = {},
     pyright = {},
     tsc = {},
+    ts_ls = {},
     tailwindcss = {},
+    roslyn_ls = {},
     --
     -- Some languages (like rust) have entire language plugins that can be useful:
     --    https://github.com/mrcjkb/rustaceanvim
