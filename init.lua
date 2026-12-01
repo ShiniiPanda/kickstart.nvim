@@ -735,6 +735,9 @@ do
     ts_ls = {},
     tailwindcss = {},
     roslyn_ls = {},
+    yamlls = {},
+    nil_ls = {},
+
     --
     -- Some languages (like rust) have entire language plugins that can be useful:
     --    https://github.com/mrcjkb/rustaceanvim

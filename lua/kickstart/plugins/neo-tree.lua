@@ -12,6 +12,9 @@ vim.keymap.set('n', '<leader>e', '<Cmd>Neotree toggle<CR>', { desc = 'Reveal Neo
 
 require('neo-tree').setup {
   filesystem = {
+    filtered_items = {
+      visible = false,
+    },
     window = {
       mappings = {
         -- Overwriting default space keymapping to be none to free up space bar for toggling
